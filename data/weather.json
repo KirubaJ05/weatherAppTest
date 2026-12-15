@@ -13,34 +13,34 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 7.66,
-    "feels_like": 6,
-    "temp_min": 6.16,
-    "temp_max": 8.43,
-    "pressure": 1025,
-    "humidity": 88,
-    "sea_level": 1025,
-    "grnd_level": 1017
+    "temp": 10.72,
+    "feels_like": 10.28,
+    "temp_min": 10.28,
+    "temp_max": 11.43,
+    "pressure": 1028,
+    "humidity": 93,
+    "sea_level": 1028,
+    "grnd_level": 1020
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.57,
-    "deg": 250
+    "speed": 3.09,
+    "deg": 190
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1797228012,
+  "dt": 1797308779,
   "sys": {
     "type": 2,
     "id": 2012208,
     "country": "FR",
-    "sunrise": 1797233792,
-    "sunset": 1797263639
+    "sunrise": 1797320240,
+    "sunset": 1797350046
   },
   "timezone": 3600,
   "id": 2988507,
   "name": "Paris",
   "cod": 200,
-  "last_updated_utc": "2026-12-14T06:06:09.628Z"
+  "last_updated_utc": "2026-12-15T04:34:29.324Z"
 }
